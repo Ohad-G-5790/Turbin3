@@ -1,0 +1,19 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = false
+skip-lint = false
+
+[programs.localnet]
+q3_26_vault = "2TsxjYH1ijgYpzAVArJsWJueGYiziegjUaar7x5dPQdm"
+
+[provider]
+cluster = "localnet"
+wallet = "~/solana/Turbin3/id2.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]
